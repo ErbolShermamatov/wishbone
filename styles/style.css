@@ -1,0 +1,862 @@
+body {
+    font-family: "Poppins";
+    font-size: 1rem;
+    color: #403E3B;
+}
+
+.container {
+    max-width: 1240px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.pos {
+    color: #645C55;
+    font-size: 0.875rem;
+}
+
+.sub-heading {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #645C55;
+}
+
+.top-title {
+    color: #1B1A1A;
+    font-size: 2.4375rem;
+    line-height: 1.07;
+}
+
+.btn {
+    color: #1B1A1A;
+    line-height: 1.5;
+    letter-spacing: 0.4px;
+    transition: all .3s;
+}
+.btn:hover {
+    color: #403E3B;
+    text-decoration: underline;
+}
+
+.btn-2 {
+    color: #fff;
+    line-height: 1.5;
+    letter-spacing: 0.4px;
+    background: #1B1A1A;
+    border-radius: 14px;
+    padding: 11px 20px;
+}
+
+
+/* ------------------------------------------------------ */
+.header__top {
+    padding: 22px 0;
+}
+
+.header__top-inner {
+    display: flex;
+    align-items: center;
+}
+
+.header__icon-box {
+    flex-grow: 1;
+}
+
+.header__top-nav {
+    color: #1B1A1A;
+    font-size: 0.9375rem;
+    display: flex;
+    gap: 32px;
+    margin-right: 32px;
+    transition: all .3s;
+}
+
+.header__top-nav-item:hover {
+    color: #403E3B;
+    text-decoration: underline;
+}
+
+.header__main {
+    background-color: #ECE7E4;
+}
+
+.header__main-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    /* padding: 100px 0; */
+}
+
+.header__main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    /* margin: 0 auto; */
+    padding: 137px 0;
+}
+
+.sub-heading-header {
+    margin-bottom: 20px;
+}
+
+.header__main-title {
+    color: #1B1A1A;
+    font-size: 4rem;
+    line-height: 1.09;
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 18px;
+}
+
+.header__main-desc {
+    line-height: 1.5;
+    width: 100%;
+    max-width: 450px;
+    margin-bottom: 41px;
+}
+
+.header__main-img-box {
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.header__main-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*Section - "firm"*/
+.firm {
+    padding: 100px 0;
+}
+
+.firm__inner {
+    display: flex;
+    justify-content: center;
+}
+
+.firm-content {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.firm-title {
+    font-size: 2rem;
+    line-height: 1.1;
+}
+
+.firm-desc {
+    width: 40%;
+}
+
+.firm-desc-text {
+    margin-bottom: 10px;
+}
+
+.firm-desc-profile {
+    display: flex;
+    align-items: center;
+}
+
+.firm-desc-profile-img-box {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    border: 3px solid #CEC4BC;
+    overflow: hidden;
+}
+
+.firm-desc-profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.firm-desc-profile-info {
+    padding: 30px 30px 44px 30px;
+}
+
+.firm-desc-profile-name {
+    color: #1B1A1A;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+}
+
+/*Section - "reeding house"*/
+.reed-house {
+    padding: 266px 75px 266px 0;
+    background: url('../images/main/reeding_bg-img.jpg') center / cover no-repeat;
+}
+
+.reed-house-content {
+    max-width: 285px;
+    margin-left: auto;
+}
+
+.sub-heading-reed {
+    color: #403E3B;
+}
+
+.reed-house-desc {
+    line-height: 1.5;
+    color: #645C55;
+}
+
+
+/*Section - "process"*/
+.process {
+    padding: 100px 0;
+}
+
+
+.process__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.process__top {
+    text-align: center;
+}
+
+
+.sub-heading-process {
+    margin-bottom: 13px;
+}
+
+.process__top-title {
+    margin-bottom: 47px;
+}
+
+
+.process__main-list {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.process__main-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25%;
+    text-align: center;
+}
+
+.process__main-item-img-box {
+    margin-bottom: 15px;
+    width: 117px;
+    height: 102px;
+}
+
+.process__main-item-img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.process__main-item-title {
+    font-size: 1.125rem;
+    line-height: 1.4;
+    margin-bottom: 10px;
+
+}
+
+.process__main-item-desc {
+    width: 100%;
+    color: #645C55;
+}
+
+/*Section - "marble"*/
+
+.marble {
+    padding: 266px 75px 266px 0;
+    background: url("../images/main/staircase-bg-img.jpg") center / cover no-repeat;
+}
+
+.marble__content {
+    max-width: 285px;
+    margin-left: auto;
+}
+
+.sub-heading-marble {
+    color: #403E3B;
+}
+
+.marble__content-desc {
+    color: #645C55;
+    line-height: 1.5;
+}
+
+/*Section - "clients"*/
+.clients {
+    padding: 125px 0;
+    background-color: #403E3B;
+
+}
+
+.clients__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.clients__content {
+    width: 37%;
+}
+
+.sub-heading-clients {
+    color: #ECE7E4;
+}
+
+.clients__content-title {
+    font-size: 2rem;
+    color: #FFFFFF;
+    margin-bottom: 14px;
+}
+
+.clients__content-desc {
+    font-size: 0.9375rem;
+    color: #ECE7E4;
+}
+
+
+.clients__sponsors-list {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    flex-wrap: wrap;
+    row-gap: 96px;
+    text-align: center;
+}
+
+.clients__sponsors-item {
+    width: 45%;
+    /* padding-bottom: 10px; */
+}
+
+.clients__sponsors-img-box {
+    width: 128px;
+}
+
+.clients__sponsors-img {
+    width: 100%;
+    object-fit: cover;
+}
+
+/*Section - 'swirling'*/
+
+.swirling {
+    padding: 266px 0 266px 60px;
+    background: url("../images/main/swirling-bg-img.jpg") center / cover no-repeat;
+}
+
+.swirling__content {
+    max-width: 285px;
+}
+
+.sub-heading-swirling {
+    color: #403E3B;
+}
+
+.swirling__desc {
+    line-height: 1.5;
+    color: #645C55;
+}
+
+/*Section - "projects"*/
+
+.projects {
+    padding: 120px 0 100px;
+    background-color: #F7F7F7;
+}
+
+.projects__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.projects__top-title {
+    margin-bottom: 15px;
+}
+
+.ptojects__top-desc {
+    color: #645C55;
+    font-size: 1.5rem;
+    line-height: 1.25;
+    margin-bottom: 42px;
+    max-width: 580px;
+}
+
+.projects__main {
+    text-align: center;
+}
+
+.projects__main-list {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 50px;
+}
+
+.projects__main-item {
+    width: 33%;
+    padding: 40px 0 40px 40px;
+    overflow: hidden;
+}
+
+.projects__main-item-wrapper {
+    height: 456px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    transform: translateY(500px);
+    transition: all .5s;
+}
+
+.projects__main-item:hover .projects__main-item-wrapper {
+    transform: translateY(0);
+}
+
+.sub-heading-projects {
+    text-align: left;
+}
+
+.projects__main-item:first-child {
+    background: url("../images/main/featured-1-img.jpg") center/cover no-repeat;
+}
+
+.projects__main-item:nth-child(2) {
+    background: url("../images/main/featured-2-img.jpg") center/cover no-repeat;
+}
+
+.projects__main-item:nth-child(3) {
+    background: url("../images/main/featured-3-img.jpg") center/cover no-repeat;
+}
+
+.projects__main-item-top {
+    transition: all .5s;
+}
+
+.projects__main-item-title {
+    font-size: 1.4375rem;
+    line-height: 1.3;
+}
+
+.projects__main-btn {
+    display: inline-block;
+}
+
+/*Section - "team"*/
+
+.team {
+    padding: 100px 0;
+}
+
+.team__inner {
+    display: flex;
+    gap: 36px;
+}
+
+.team__content {
+    width: 65%;
+}
+
+.team__content-title {
+    font-size: 2rem;
+    line-height: 1.1;
+    margin-bottom: 14px;
+}
+
+.team__content-desc {
+    font-size: 0.9375rem;
+    color: #645C55;
+    margin-bottom: 30px;
+}
+
+.team__content-btn {
+    padding: 11px 20px;
+}
+
+.team__imgs {
+    display: flex;
+    justify-content: center;
+}
+
+.team__imgs-list {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    row-gap: 36px;
+    column-gap: 100px;
+}
+
+.team__imgs-item {
+    display: flex;
+}
+
+.team__imgs-img-box {
+    width: 84px;
+    height: 84px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 3px solid #CEC4BC;
+}
+
+.team__imgs-img {
+    width: 100%;
+    object-fit: contain;
+}
+
+.team__imgs-info {
+    padding: 30px;
+}
+
+.team__imgs-name {
+    font-size: 1.0625rem;
+    line-height: 1.5;
+    color: #1B1A1A;
+}
+
+/*Section - "contacts"*/
+
+.contacts {
+    padding: 100px 0;
+    background-color: #CEC4BC;
+}
+
+.contacts__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contacts__content {
+    width: 50%;
+}
+
+
+.contacts__content-title {
+    font-size: 2.5rem;
+    color: #1B1A1A;
+}
+
+.contacts-btn {
+    padding: 11px 20px;
+}
+
+
+/*Footer*/
+.footer {
+    padding: 60px 0;
+    background-color: #F7F7F7;
+}
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.footer__content-img-box {
+    width: 256px;
+    margin-bottom: 20px;
+}
+.footer__content-img {
+    width: 100%;
+    object-fit: cover;
+}
+.footer__content-desc {
+    color: #645C55;
+    font-size: 0.875rem;
+    line-height: 1.4;
+}
+
+.footer__socials-list {
+    display: flex;
+    gap: 20px;
+}
+.footer__socials-item {
+    display: flex;
+    width: 24px;
+    height: 24px;
+}
+.footer__socials-link {
+    width: 100%;
+}
+.footer__socials-icon {
+    width: 100%;
+    object-fit: cover;
+}
+
+#scroll-up-btn {
+    position: fixed;
+    padding: 10px 20px;
+    font-size: 1.25rem;
+    background-color: #403E3B;
+    border-radius: 14px;
+    color: #fff;
+    bottom: 25px;
+    right: 25px;
+    transition: all .3s;
+}
+.scroll-up-hidden {
+    display: none;
+    transition: all .3s;
+}
+
+/*Adaptive*/
+@media (max-width: 950px) {
+    .header__main-img-box {
+        display: none;
+    }
+    .clients__inner {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .clients__sponsors-list {
+        gap: 25px;
+    }
+    .clients__sponsors-item {
+        width: auto;
+    }
+    .projects__main-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+    .projects__top {
+        text-align: center;
+    }
+    .ptojects__top-desc {
+        margin: 0 auto;
+    }
+    .projects__main-item {
+        width: 45%;
+    }
+    .team__inner {
+        flex-direction: column;
+        align-items: center;
+    }
+    .team__imgs-list {
+        gap: 50px;
+        justify-content: center;
+    }
+    .projects__main-item-wrapper {
+        transform: translateY(0%);
+    }
+}
+
+@media(max-width: 600px) {
+    .header__top-inner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+    .header__top-nav {
+        gap: 30px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-right: 0;
+    }
+    .header__main-content {
+        padding: 100px 0;
+    }
+    .firm-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+    .firm-desc {
+        width: 70%;
+    }
+    .firm-desc-profile {
+        justify-content: center;
+    }
+    .reed-house {
+        padding: 266px 0;
+    }
+    .reed-house-content {
+        text-align: center;
+        margin: 0 auto;
+    }
+    .reed-house-desc, .sub-heading-reed {
+        color: #343230;
+    }
+    .sub-heading-reed {
+        margin-bottom: 10px;
+    }
+    .process__main-list {
+        flex-direction: column;
+        align-items: center;
+    }
+    .process__main-item {
+        width: 50%;
+    }
+    .marble {
+        padding: 266px 0;
+    }
+    .marble__content {
+        text-align: center;
+        margin: 0 auto;
+    }
+    .sub-heading-marble, .marble__content-desc {
+        color: #343230;
+    }
+    .clients {
+        padding: 100px 0;
+    }
+    .clients__sponsors-list {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .clients__content {
+        text-align: center;
+        width: 80%;
+    }
+    .swirling {
+        padding: 200px 0;
+    }
+    .swirling__content {
+        margin: 0 auto;
+        text-align: center;
+    }
+    .projects__main-list {
+        flex-direction: column;
+        align-items: center;
+    }
+    .projects__main-item {
+        width: 80%;
+    }
+    .team__content {
+        text-align: center;
+    }
+    .team__imgs-list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+    .contacts__inner {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .contacts__content {
+        width: 80%;
+    }
+}
+
+@media (max-width: 501px) {
+    .header__main-title {
+        font-size: 3rem;
+    }
+    .projects__main-item-wrapper {
+        height: 300px;
+    }
+    .contacts {
+        padding: 70px 0;
+    }
+    .process__main-item {
+        width: 70%;
+    }
+    .process__top-title {
+        font-size: 1.9rem;
+    }
+    .footer__inner {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    .swirling {
+        padding: 200px 0;
+    }
+    .marble {
+        padding: 200px 0;
+    }
+    .process__main-list {
+        gap: 60px;
+    }
+    .firm-content {
+        gap: 30px;
+    }
+}
+@media(max-width: 420px) {
+    .header__main-content {
+        padding: 50px 0;
+    }
+    .projects__main-item {
+        padding-left: 20px;
+    }
+    .contacts__content-title {
+        font-size: 2rem;
+    }
+    .firm-desc-profile-info {
+        padding: 20px;
+    }
+    .firm-desc-text {
+        margin-bottom: 20px;
+    }
+    .firm-desc-profile-img-box {
+        width: 60px;
+        height: 60px;
+    }
+    .process__main-item-img-box {
+        width: 80px;
+        height: 80px;
+    }
+    .projects__top-title {
+        font-size: 2rem;
+    }
+    .process__main-list {
+        gap: 40px;
+    }
+    .ptojects__top-desc {
+        font-size: 1rem;
+    }
+    .header__main-desc {
+        width: 80%;
+        margin-bottom: 30px;
+    }
+    .firm {
+        padding: 50px 0;
+    }
+    .reed-house {
+        padding: 200px 0;
+    }
+    .process {
+        padding: 50px 0;
+    }
+    .team {
+        padding: 50px 0;
+    }
+}
+
+@media(max-width: 375px) {
+    .header__main-title {
+        font-size: 2.5rem;
+    }
+    .header__top-nav {
+        row-gap: 20px;
+    }
+    .process__top-title {
+        font-size: 1.5rem;
+        margin-bottom: 30px;
+    }
+    .projects__main-item-wrapper {
+        height: 250px;
+    }
+    .projects {
+        padding: 100px 0 80px;
+    }
+
+}
